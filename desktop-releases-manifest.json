@@ -1,0 +1,376 @@
+[
+  {
+    "platform": "mac",
+    "slug": "xtreamvault",
+    "appName": "XtreamVault para Mac (macOS)",
+    "version": "2.3.0",
+    "tag": "xtreamvault-mac-v2.3.0",
+    "isLatest": false,
+    "date": "2026-12-21",
+    "minOs": "macOS 12 Monterey o superior (Apple Silicon M1–M5 e Intel)",
+    "tagline": "Gestor Zero-Knowledge nativo para macOS (Apple Silicon M1–M5 e Intel) con blindaje anti-phishing, Touch ID, captura de códigos QR 2FA desde pantalla, extensiones v2.8.1 para Chrome y Mozilla Firefox y sincronización E2EE.",
+    "changelog": "v2.3.0 — Versión inicial de XtreamVault para macOS (Apple Silicon e Intel):\n• Gestor Zero-Knowledge nativo para macOS con cifrado Argon2id + Dual-AEAD y sincronización E2EE con Android.\n• Autenticación con Touch ID + Llavero de macOS, gestor de contraseñas, códigos 2FA (TOTP), redes Wi-Fi y Notas Blindadas.\n• Integración inicial con puente local para autocompletado en navegadores.",
+    "webUrl": "https://xtreambyte.com/programas-mac/xtreamvault",
+    "driveFolderUrl": "https://drive.google.com/drive/folders/1CiI9SurqufWbQS30_4Md3hTn-0nJwo6G",
+    "assets": [
+      {
+        "variant": "primary",
+        "arch": "Apple Silicon (M1–M5 / arm64)",
+        "filename": "XtreamVault-2.3.0-mac-arm64.zip",
+        "size": 114310544,
+        "sha256": "1fce0baf55fa8ce71208bd77ebfb561ce46bc5b79640afc74c05ed13b20c3f19",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1OgFfHXru-LBQJQAQrrgk3Bm0W3STQ5_7&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.3.0/XtreamVault-2.3.0-mac-arm64.zip"
+      },
+      {
+        "variant": "secondary",
+        "arch": "Mac Intel (x64)",
+        "filename": "XtreamVault-2.3.0-mac-x64.zip",
+        "size": 121058826,
+        "sha256": "675e54495723d1cd6d74babc4bd91e55fdf867e70978519f404f7d8d215e0bad",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=192XpiJJGhLChrGWng719DBY-Lg_C8WMr&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.3.0/XtreamVault-2.3.0-mac-x64.zip"
+      }
+    ]
+  },
+  {
+    "platform": "mac",
+    "slug": "xtreamvault",
+    "appName": "XtreamVault para Mac (macOS)",
+    "version": "2.4.0",
+    "tag": "xtreamvault-mac-v2.4.0",
+    "isLatest": false,
+    "date": "2026-12-21",
+    "minOs": "macOS 12 Monterey o superior (Apple Silicon M1–M5 e Intel)",
+    "tagline": "Gestor Zero-Knowledge nativo para macOS (Apple Silicon M1–M5 e Intel) con blindaje anti-phishing, Touch ID, captura de códigos QR 2FA desde pantalla, extensiones v2.8.1 para Chrome y Mozilla Firefox y sincronización E2EE.",
+    "changelog": "v2.4.0 — Mejoras de sincronización E2EE, interfaz y estabilidad en macOS:\n• Sincronización más rápida con la bóveda en la nube y detección mejorada de cambios entre dispositivos.\n• Mejoras en la vista de códigos 2FA (TOTP), lectura de redes Wi-Fi de macOS y protección anti-capturas.\n• Optimizaciones de rendimiento y correcciones menores para Apple Silicon e Intel.",
+    "webUrl": "https://xtreambyte.com/programas-mac/xtreamvault",
+    "driveFolderUrl": "https://drive.google.com/drive/folders/1CiI9SurqufWbQS30_4Md3hTn-0nJwo6G",
+    "assets": [
+      {
+        "variant": "primary",
+        "arch": "Apple Silicon (M1–M5 / arm64)",
+        "filename": "XtreamVault-2.4.0-mac-arm64.zip",
+        "size": 114355831,
+        "sha256": "c5e65e9df7d2d1794e6f2201a26c81a08a11312eb173813dc51dec57f5bed2c2",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1sLtM73kcwVxsi5WG0VnDOQ-FFuuVIgTF&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.4.0/XtreamVault-2.4.0-mac-arm64.zip"
+      },
+      {
+        "variant": "secondary",
+        "arch": "Mac Intel (x64)",
+        "filename": "XtreamVault-2.4.0-mac-x64.zip",
+        "size": 121104114,
+        "sha256": "2e734e837cb7c8c272a5e8d1345d92a1437be7c27e8ba9235dcd3159bc5a867c",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1MjudiMLijeJlun8fqnfyt01FifXX5wUS&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.4.0/XtreamVault-2.4.0-mac-x64.zip"
+      }
+    ]
+  },
+  {
+    "platform": "mac",
+    "slug": "xtreamvault",
+    "appName": "XtreamVault para Mac (macOS)",
+    "version": "2.5.0",
+    "tag": "xtreamvault-mac-v2.5.0",
+    "isLatest": false,
+    "date": "2026-12-26",
+    "minOs": "macOS 12 Monterey o superior (Apple Silicon M1–M5 e Intel)",
+    "tagline": "Gestor Zero-Knowledge nativo para macOS (Apple Silicon M1–M5 e Intel) con blindaje anti-phishing, Touch ID, captura de códigos QR 2FA desde pantalla, extensiones v2.8.1 para Chrome y Mozilla Firefox y sincronización E2EE.",
+    "changelog": "v2.5.0 — Nuevo Generador en Registros y Cambios de Contraseña + Sincronización con Windows PC:\n• Extensión de navegador v2.7 incluida: detecta automáticamente formularios de REGISTRO y CAMBIO DE CONTRASEÑA en cualquier web y ofrece el botón flotante \"✨ Generar\" + tarjeta inteligente.\n• En cambios de contraseña nunca borra tu clave actual: rellena solo nueva contraseña + confirmación, permite rellenar la actual en 1 clic y actualiza la cuenta existente sin duplicar.\n• Sincronización E2EE completa entre Mac, Windows PC y Android con la misma Clave Secreta de 256 bits.\n• Touch ID nativo + Llavero de macOS, detección de redes Wi-Fi del Mac y protección anti-capturas.",
+    "webUrl": "https://xtreambyte.com/programas-mac/xtreamvault",
+    "driveFolderUrl": "https://drive.google.com/drive/folders/1CiI9SurqufWbQS30_4Md3hTn-0nJwo6G",
+    "assets": [
+      {
+        "variant": "primary",
+        "arch": "Apple Silicon (M1–M5 / arm64)",
+        "filename": "XtreamVault-2.5.0-mac-arm64.zip",
+        "size": 110534139,
+        "sha256": "ad7ead6bfe29ec5a730e04491df00ad2e0f570a060b29ec209bb69960ac2c167",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1g4l11hJSdic0fhrGGg6Ww9_atIr5P2uP&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.5.0/XtreamVault-2.5.0-mac-arm64.zip"
+      },
+      {
+        "variant": "secondary",
+        "arch": "Mac Intel (x64)",
+        "filename": "XtreamVault-2.5.0-mac-x64.zip",
+        "size": 115446733,
+        "sha256": "74b68edf0dcbd35ddd4b75c9741894906f04a85fa98e2b34375113c0b72c0dbc",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1pLWGAJENPCugSskIvCkztp0l5YdRcZiZ&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.5.0/XtreamVault-2.5.0-mac-x64.zip"
+      }
+    ]
+  },
+  {
+    "platform": "mac",
+    "slug": "xtreamvault",
+    "appName": "XtreamVault para Mac (macOS)",
+    "version": "2.6.0",
+    "tag": "xtreamvault-mac-v2.6.0",
+    "isLatest": false,
+    "date": "2026-12-26",
+    "minOs": "macOS 12 Monterey o superior (Apple Silicon M1–M5 e Intel)",
+    "tagline": "Gestor Zero-Knowledge nativo para macOS (Apple Silicon M1–M5 e Intel) con blindaje anti-phishing, Touch ID, captura de códigos QR 2FA desde pantalla, extensiones v2.8.1 para Chrome y Mozilla Firefox y sincronización E2EE.",
+    "changelog": "v2.6.0 — Búsqueda blindada + Extensiones v2.8 para Chrome y Mozilla Firefox en macOS:\n• Corregido el crash al buscar en la bóveda (sanitización profunda de registros antiguos/sincronizados + ErrorBoundary).\n• NUEVAS extensiones oficiales v2.8 incluidas para Google Chrome / Brave / Edge / Arc / Opera y Mozilla Firefox en macOS.\n• Menú flotante de sugerencias de contraseñas al hacer clic en campos de usuario, correo o contraseña (relleno en 1 clic, soporte para logins en 2 pasos y buscador global en el popup).\n• Generador inteligente en registros y cambios de contraseña sin sobrescribir tu clave actual.\n• Touch ID nativo, Llavero de macOS, Wi-Fi del Mac y sincronización E2EE con Windows PC y Android.",
+    "webUrl": "https://xtreambyte.com/programas-mac/xtreamvault",
+    "driveFolderUrl": "https://drive.google.com/drive/folders/1CiI9SurqufWbQS30_4Md3hTn-0nJwo6G",
+    "assets": [
+      {
+        "variant": "primary",
+        "arch": "Apple Silicon (M1–M5 / arm64)",
+        "filename": "XtreamVault-2.6.0-mac-arm64.zip",
+        "size": 110612484,
+        "sha256": "1ac97eb626f5937a811bd35750a2549367d26bc813c1e7f852b1288478d4245a",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1RZt1YsjDjXspfNknFiJsOx6M6WI6nYav&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.6.0/XtreamVault-2.6.0-mac-arm64.zip"
+      },
+      {
+        "variant": "secondary",
+        "arch": "Mac Intel (x64)",
+        "filename": "XtreamVault-2.6.0-mac-x64.zip",
+        "size": 115525078,
+        "sha256": "41699601537b27eab2bc7ca49c624a151f9a35ce8d88c95e0d43ad4c05a8167f",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1LXfiLvy8T67zjUBNc7iXqE-qx-4BVYDO&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.6.0/XtreamVault-2.6.0-mac-x64.zip"
+      }
+    ]
+  },
+  {
+    "platform": "windows",
+    "slug": "xtreamvault",
+    "appName": "XtreamVault para Windows PC",
+    "version": "2.5.0",
+    "tag": "xtreamvault-win-v2.5.0",
+    "isLatest": false,
+    "date": "2026-12-26",
+    "minOs": "Windows 10 / 11 (64-bit)",
+    "tagline": "Gestor Zero-Knowledge nativo para Windows PC con blindaje anti-phishing, captura de códigos QR 2FA desde pantalla, extensiones v2.8.1 para Chrome y Mozilla Firefox y sincronización E2EE con Mac y Android.",
+    "changelog": "v2.5.0 — Lanzamiento oficial para Windows PC + Extensión v2.7:\n• Instalador nativo para Windows 10/11 (.exe con accesos directos en Escritorio y Menú Inicio) + versión Portable (.zip).\n• Extensión de navegador v2.7 incluida: detecta automáticamente formularios de REGISTRO y CAMBIO DE CONTRASEÑA en cualquier sitio web y muestra el botón flotante \"✨ Generar\" + tarjeta inteligente.\n• En formularios de cambio de contraseña nunca borra tu clave actual: rellena únicamente la nueva contraseña y confirmación, te ofrece rellenar la actual en 1 clic y actualiza tu registro guardado sin crear duplicados.\n• Detección nativa de redes Wi-Fi de Windows (netsh wlan) + códigos QR Wi-Fi.\n• Cifrado DPAPI nativo de Windows, protección contra capturas de pantalla, atajo global Ctrl+Shift+S y sincronización E2EE instantánea con Mac y Android.",
+    "webUrl": "https://xtreambyte.com/programas-windows/xtreamvault",
+    "driveFolderUrl": "https://drive.google.com/drive/folders/1EsY6vWqwRQYlzEKcdQ5iYsHocoum2_I3",
+    "assets": [
+      {
+        "variant": "primary",
+        "arch": "Windows x64 Instalador (.exe)",
+        "filename": "XtreamVault-2.5.0-win-x64-Setup.exe",
+        "size": 99925077,
+        "sha256": "a7131e5296949e2a89e5eccb3e1cdcf44015ddade5244bc198927efd431636d4",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1KAjqZUWF0H_AwlNuECDsf-e0DY_NpZ2I&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.5.0/XtreamVault-2.5.0-win-x64-Setup.exe"
+      },
+      {
+        "variant": "secondary",
+        "arch": "Windows x64 Portable (.zip)",
+        "filename": "XtreamVault-2.5.0-win-x64.zip",
+        "size": 133670702,
+        "sha256": "71c36846e968cd8fe01aba5e2f3fc7c454ce386131f6c32ab14783ce7a04f480",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1HCPK2YAUQ-fQBqt0TFuDDNxilqCUjH8I&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.5.0/XtreamVault-2.5.0-win-x64.zip"
+      }
+    ]
+  },
+  {
+    "platform": "windows",
+    "slug": "xtreamvault",
+    "appName": "XtreamVault para Windows PC",
+    "version": "2.6.0",
+    "tag": "xtreamvault-win-v2.6.0",
+    "isLatest": false,
+    "date": "2026-12-26",
+    "minOs": "Windows 10 / 11 (64-bit)",
+    "tagline": "Gestor Zero-Knowledge nativo para Windows PC con blindaje anti-phishing, captura de códigos QR 2FA desde pantalla, extensiones v2.8.1 para Chrome y Mozilla Firefox y sincronización E2EE con Mac y Android.",
+    "changelog": "v2.6.0 — Búsqueda blindada + Extensiones v2.8 para Chrome y Mozilla Firefox:\n• Corregido el crash al buscar en la bóveda (sanitización profunda de registros antiguos/sincronizados + ErrorBoundary para evitar cierres o pantalla en blanco).\n• NUEVAS extensiones oficiales v2.8 incluidas para Google Chrome / Edge / Brave / Opera y Mozilla Firefox (Windows y Mac).\n• Sugerencias flotantes de contraseñas guardadas al hacer clic en cualquier campo de usuario, correo o contraseña (relleno en 1 clic, soporte para inicios en 2 pasos y buscador global dentro del popup).\n• Generador inteligente en registros y cambios de contraseña: nunca sobrescribe tu contraseña actual y actualiza tu registro guardado sin duplicados.\n• Instalador nativo Windows 10/11 (.exe) + Portable (.zip) con cifrado Argon2id + Dual-AEAD, DPAPI y sincronización E2EE con Mac y Android.",
+    "webUrl": "https://xtreambyte.com/programas-windows/xtreamvault",
+    "driveFolderUrl": "https://drive.google.com/drive/folders/1EsY6vWqwRQYlzEKcdQ5iYsHocoum2_I3",
+    "assets": [
+      {
+        "variant": "primary",
+        "arch": "Windows x64 Instalador (.exe)",
+        "filename": "XtreamVault-2.6.0-win-x64-Setup.exe",
+        "size": 99904090,
+        "sha256": "6562d7338ecc8ca16f696dd59a985d343694d4547bcde92aa15bf1418c75e106",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1Qx7_HSmfyX5bXMQNtO0i87nNbwfclJLn&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.6.0/XtreamVault-2.6.0-win-x64-Setup.exe"
+      },
+      {
+        "variant": "secondary",
+        "arch": "Windows x64 Portable (.zip)",
+        "filename": "XtreamVault-2.6.0-win-x64.zip",
+        "size": 133748650,
+        "sha256": "ca5167abf02bfd2e28ff45b6d1f241be2f4468e7fa957a260325c78a804fea24",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1UFh2nigyw2Hc4ZhdacCjO30nmASN3H-N&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.6.0/XtreamVault-2.6.0-win-x64.zip"
+      }
+    ]
+  },
+  {
+    "platform": "mac",
+    "slug": "xtreamvault",
+    "appName": "XtreamVault para Mac (macOS)",
+    "version": "2.7.0",
+    "tag": "xtreamvault-mac-v2.7.0",
+    "isLatest": false,
+    "date": "2026-12-27",
+    "minOs": "macOS 12 Monterey o superior (Apple Silicon M1–M5 e Intel)",
+    "tagline": "Gestor Zero-Knowledge nativo para macOS (Apple Silicon M1–M5 e Intel) con blindaje anti-phishing, Touch ID, captura de códigos QR 2FA desde pantalla, extensiones v2.8.1 para Chrome y Mozilla Firefox y sincronización E2EE.",
+    "changelog": "v2.7.0 — Captura de códigos QR 2FA desde pantalla + Enlaces otpauth:// en macOS:\n• NUEVO al editar o crear un login (sección 2FA): botón \"Capturar QR pantalla\" para leer automáticamente cualquier código QR 2FA visible en tu Mac (o arrastrar un recuadro sobre el QR).\n• También incluye \"Pegar captura QR\" (compatible con ⌘+⇧+Ctrl+4), \"Cámara / Imagen\" y acceso rápido a permisos de Grabación de Pantalla de macOS.\n• Registro nativo de enlaces otpauth:// en macOS para abrir códigos 2FA directo en XtreamVault.\n• Incluye búsqueda blindada de v2.6.0 y extensiones oficiales v2.8 para Chrome / Brave / Edge / Arc y Mozilla Firefox.",
+    "webUrl": "https://xtreambyte.com/programas-mac/xtreamvault",
+    "driveFolderUrl": "https://drive.google.com/drive/folders/1CiI9SurqufWbQS30_4Md3hTn-0nJwo6G",
+    "assets": [
+      {
+        "variant": "primary",
+        "arch": "Apple Silicon (M1–M5 / arm64)",
+        "filename": "XtreamVault-2.7.0-mac-arm64.zip",
+        "size": 110655079,
+        "sha256": "8d249f90c012947947b569b7e156014ce6bf02f499487cff181fd71e2dc38f7a",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1s50_3HP5cgAi_38qLdc3CPtsHoZ1A_a3&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.7.0/XtreamVault-2.7.0-mac-arm64.zip"
+      },
+      {
+        "variant": "secondary",
+        "arch": "Mac Intel (x64)",
+        "filename": "XtreamVault-2.7.0-mac-x64.zip",
+        "size": 115567673,
+        "sha256": "469d61d25523edcf9689fb5bf6d3a4dffabd2d68eed9650e82016a1fad0b7220",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1HkNsAvCUuBJXQD4Euz8LM5GScyrFGdcj&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.7.0/XtreamVault-2.7.0-mac-x64.zip"
+      }
+    ]
+  },
+  {
+    "platform": "mac",
+    "slug": "xtreamvault",
+    "appName": "XtreamVault para Mac (macOS)",
+    "version": "2.7.1",
+    "tag": "xtreamvault-mac-v2.7.1",
+    "isLatest": false,
+    "date": "2026-12-27",
+    "minOs": "macOS 12 Monterey o superior (Apple Silicon M1–M5 e Intel)",
+    "tagline": "Gestor Zero-Knowledge nativo para macOS (Apple Silicon M1–M5 e Intel) con blindaje anti-phishing, Touch ID, captura de códigos QR 2FA desde pantalla, extensiones v2.8.1 para Chrome y Mozilla Firefox y sincronización E2EE.",
+    "changelog": "v2.7.1 — Actualización de Seguridad Integral + Extensiones v2.8.1 en macOS:\n• Blindaje anti-phishing en el puente local (127.0.0.1:47891): aislamiento estricto en dominios compartidos (github.io, vercel.app, pages.dev), validación de Host/Origin y rate-limit ante tokens inválidos.\n• Protección adicional en Electron: bloqueo de will-navigate, popups denegados y permisos restringidos exclusivamente a cámara/portapapeles.\n• Cero secretos en texto plano en disco (Llavero de macOS / RAM-only) y verificación criptográfica state en OAuth local.\n• Extensiones v2.8.1 (Chrome y Mozilla Firefox): bloquean autocompletado en iframes de terceros (frameId: 0) y sitios HTTP sin cifrar, manteniendo captura QR 2FA desde pantalla y otpauth://.",
+    "webUrl": "https://xtreambyte.com/programas-mac/xtreamvault",
+    "driveFolderUrl": "https://drive.google.com/drive/folders/1CiI9SurqufWbQS30_4Md3hTn-0nJwo6G",
+    "assets": [
+      {
+        "variant": "primary",
+        "arch": "Apple Silicon (M1–M5 / arm64)",
+        "filename": "XtreamVault-2.7.1-mac-arm64.zip",
+        "size": 110659317,
+        "sha256": "a1d0b1419ba232e7022ecaa38677dc6dbb7beb3b5d982fa88ecffe951750bdf0",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1ufmSXnq0Y8R5jZd8AQcol5OAffqK_2VT&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.7.1/XtreamVault-2.7.1-mac-arm64.zip"
+      },
+      {
+        "variant": "secondary",
+        "arch": "Mac Intel (x64)",
+        "filename": "XtreamVault-2.7.1-mac-x64.zip",
+        "size": 115571911,
+        "sha256": "fb8a19032886ce0658bece5f93be43b34c7efcaf2f581c4187a8c05809b50950",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1V8mMyhVDEMCCdpEzhtRG_8xig1CmRAkp&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.7.1/XtreamVault-2.7.1-mac-x64.zip"
+      }
+    ]
+  },
+  {
+    "platform": "mac",
+    "slug": "xtreamvault",
+    "appName": "XtreamVault para Mac (macOS)",
+    "version": "2.7.2",
+    "tag": "xtreamvault-mac-v2.7.2",
+    "isLatest": true,
+    "date": "2026-12-27",
+    "minOs": "macOS 12 Monterey o superior (Apple Silicon M1–M5 e Intel)",
+    "tagline": "Gestor Zero-Knowledge nativo para macOS (Apple Silicon M1–M5 e Intel) con blindaje anti-phishing, Touch ID, captura de códigos QR 2FA desde pantalla, extensiones v2.8.1 para Chrome y Mozilla Firefox y sincronización E2EE.",
+    "changelog": "v2.7.2 — Corrección Pantalla Negra en Mac Apple Silicon (M1–M5) + Firma Completa macOS:\n• Firma ad-hoc recursiva verificada en todo el paquete macOS (XtreamVault.app, Electron Framework y procesos Helper Renderer/GPU) para ejecución limpia en chips Apple Silicon M1, M2, M3, M4 y M5.\n• Mitigación del fallo gráfico Skia Graphite en Electron 40 sobre macOS Apple Silicon y eliminación de vibrancy innecesario sobre fondo opaco (evita ventanas en negro al abrir o reanudar).\n• Recuperación automática de ventana y diagnóstico de arranque si ocurre un fallo del renderizador.\n• Incluye todo el blindaje anti-phishing de v2.7.1, captura QR 2FA desde pantalla, otpauth:// y extensiones v2.8.1 (Chrome y Mozilla Firefox).",
+    "webUrl": "https://xtreambyte.com/programas-mac/xtreamvault",
+    "driveFolderUrl": "https://drive.google.com/drive/folders/1CiI9SurqufWbQS30_4Md3hTn-0nJwo6G",
+    "assets": [
+      {
+        "variant": "primary",
+        "arch": "Apple Silicon (M1–M5 / arm64)",
+        "filename": "XtreamVault-2.7.2-mac-arm64.zip",
+        "size": 110679754,
+        "sha256": "0b227ca0285f1b2c3f538eeaf32dca4842b556b6489e51300252dbcf2f44cd28",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1FnQZU26R6BFYq38pUPKIR52xs2Yw-Uku&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.7.2/XtreamVault-2.7.2-mac-arm64.zip"
+      },
+      {
+        "variant": "secondary",
+        "arch": "Mac Intel (x64)",
+        "filename": "XtreamVault-2.7.2-mac-x64.zip",
+        "size": 117240880,
+        "sha256": "c049f0efc9751cf108617d84fb8e2bbd1b591cdc39edcb54bc605aabef321f0e",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1Ohpc7nGOxiyMzw4k0vvW3xLbAPzSbrlW&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.7.2/XtreamVault-2.7.2-mac-x64.zip"
+      }
+    ]
+  },
+  {
+    "platform": "windows",
+    "slug": "xtreamvault",
+    "appName": "XtreamVault para Windows PC",
+    "version": "2.7.0",
+    "tag": "xtreamvault-win-v2.7.0",
+    "isLatest": false,
+    "date": "2026-12-27",
+    "minOs": "Windows 10 / 11 (64-bit)",
+    "tagline": "Gestor Zero-Knowledge nativo para Windows PC con blindaje anti-phishing, captura de códigos QR 2FA desde pantalla, extensiones v2.8.1 para Chrome y Mozilla Firefox y sincronización E2EE con Mac y Android.",
+    "changelog": "v2.7.0 — Captura de códigos QR 2FA desde pantalla + Enlaces otpauth://:\n• NUEVO al editar o crear un login (sección 2FA): botón \"Capturar QR pantalla\" que oculta un instante XtreamVault, captura tus monitores y lee automáticamente cualquier código QR 2FA (o te deja recortar el área con el ratón).\n• También incluye \"Pegar captura QR\" desde el portapapeles (Win+Shift+S) y \"Cámara / Imagen\" para leer QR 2FA con webcam o archivo .png/.jpg, 100% local y sin internet.\n• Registro nativo del protocolo otpauth:// en Windows para abrir enlaces 2FA directo en XtreamVault y vincularlos a una cuenta existente o nueva.\n• Incluye la corrección de búsqueda de v2.6.0 y las extensiones oficiales v2.8 para Chrome / Edge / Brave / Opera y Mozilla Firefox.",
+    "webUrl": "https://xtreambyte.com/programas-windows/xtreamvault",
+    "driveFolderUrl": "https://drive.google.com/drive/folders/1EsY6vWqwRQYlzEKcdQ5iYsHocoum2_I3",
+    "assets": [
+      {
+        "variant": "primary",
+        "arch": "Windows x64 Instalador (.exe)",
+        "filename": "XtreamVault-2.7.0-win-x64-Setup.exe",
+        "size": 99912597,
+        "sha256": "ba8ed3262e04fd7568931d0e261ab18108778be292e18de6d8c13ae508ca2670",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1apm4YloDJLhBUXd7fzOElYrbzXxyXEPe&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.7.0/XtreamVault-2.7.0-win-x64-Setup.exe"
+      },
+      {
+        "variant": "secondary",
+        "arch": "Windows x64 Portable (.zip)",
+        "filename": "XtreamVault-2.7.0-win-x64.zip",
+        "size": 133791221,
+        "sha256": "20b227e6c35c1283b58f8348c603b53e9099e3d702db3ad97a4cd90d52a40f94",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1jbjgyhBBMCk9zjael4XHSkhUj6TmdHA3&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.7.0/XtreamVault-2.7.0-win-x64.zip"
+      }
+    ]
+  },
+  {
+    "platform": "windows",
+    "slug": "xtreamvault",
+    "appName": "XtreamVault para Windows PC",
+    "version": "2.7.1",
+    "tag": "xtreamvault-win-v2.7.1",
+    "isLatest": true,
+    "date": "2026-12-27",
+    "minOs": "Windows 10 / 11 (64-bit)",
+    "tagline": "Gestor Zero-Knowledge nativo para Windows PC con blindaje anti-phishing, captura de códigos QR 2FA desde pantalla, extensiones v2.8.1 para Chrome y Mozilla Firefox y sincronización E2EE con Mac y Android.",
+    "changelog": "v2.7.1 — Actualización de Seguridad Integral + Extensiones v2.8.1:\n• Blindaje anti-phishing en el puente de navegador (127.0.0.1:47891): exige coincidencia exacta en hostings compartidos (github.io, vercel.app, pages.dev, etc.), elimina falsos positivos por título, valida Host/Origin estrictos y limita intentos fallidos de token.\n• Protección adicional en Electron: bloqueo de navegaciones externas (will-navigate), denegación de ventanas emergentes y permisos restringidos exclusivamente a cámara para el escáner QR.\n• Cero secretos en texto plano en disco (DPAPI / RAM-only) y verificación de parámetro criptográfico state en el inicio de sesión OAuth local.\n• Extensiones v2.8.1 (Chrome y Mozilla Firefox): bloquean autocompletado en iframes de terceros (frameId: 0) y sitios HTTP sin cifrar, además de incluir todas las funciones de captura QR 2FA de v2.7.0.",
+    "webUrl": "https://xtreambyte.com/programas-windows/xtreamvault",
+    "driveFolderUrl": "https://drive.google.com/drive/folders/1EsY6vWqwRQYlzEKcdQ5iYsHocoum2_I3",
+    "assets": [
+      {
+        "variant": "primary",
+        "arch": "Windows x64 Instalador (.exe)",
+        "filename": "XtreamVault-2.7.1-win-x64-Setup.exe",
+        "size": 99932978,
+        "sha256": "687defeb8aab60151dbc3f670f6ed55f921f895d80ac1c0bc3820bc5e0ff773c",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1bRvDk9FSwEHfY6xofwQTvXtNqEvxU3Y8&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.7.1/XtreamVault-2.7.1-win-x64-Setup.exe"
+      },
+      {
+        "variant": "secondary",
+        "arch": "Windows x64 Portable (.zip)",
+        "filename": "XtreamVault-2.7.1-win-x64.zip",
+        "size": 133795452,
+        "sha256": "653cb019d5949030334be438f5a813f4c8a15d2837f341968f64ae285d862cc0",
+        "driveDownloadUrl": "https://drive.usercontent.google.com/download?id=1a1oNJ72j-DsrfgSZEfDDrHG5gWm2iM5n&export=download&confirm=t",
+        "githubDownloadUrl": "https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.7.1/XtreamVault-2.7.1-win-x64.zip"
+      }
+    ]
+  }
+]
