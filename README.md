@@ -1,22 +1,55 @@
-# 📦 XtreamByte — Descargas Oficiales (Android Releases)
+# 📦 XtreamByte — Descargas Oficiales (Android, macOS y Windows)
 
-Repositorio oficial de distribución binaria (**GitHub Releases**) para las aplicaciones Android desarrolladas por **XtreamByte (`strikergcom`)**.
+Repositorio oficial de distribución binaria (**GitHub Releases**) para las aplicaciones y programas desarrollados por **XtreamByte (`strikergcom`)**.
 
-- 🌐 **Portal oficial de Apps Android:** https://xtreambyte.com/aplicaciones-android
-- 📂 **Mirror oficial en Google Drive (`Android-Proyectos`):** https://drive.google.com/drive/folders/1jU0xkKXgQ5hvep_NYQPv3XTYYqnsCx0Q
+### 🌐 Portales Oficiales y Mirrors en Google Drive
+- 🤖 **Apps Android:** https://xtreambyte.com/aplicaciones-android · [📂 Google Drive (`Proyectos/Android`)](https://drive.google.com/drive/folders/1jU0xkKXgQ5hvep_NYQPv3XTYYqnsCx0Q)
+- 🍎 **Programas Mac (macOS):** https://xtreambyte.com/programas-mac · [📂 Google Drive (`Proyectos/Mac`)](https://drive.google.com/drive/folders/1RAzTFg-qAhg3hf36lrDCEcBtzBrG7zXW)
+- 🪟 **Programas Windows PC:** https://xtreambyte.com/programas-windows · [📂 Google Drive (`Proyectos/Windows`)](https://drive.google.com/drive/folders/1CgkZWmrls8ItU6BvfqJl_C6cN-5xehzc)
 
 ---
 
 ## ⭐ Últimas Versiones Recomendadas
 
-| Aplicación | Versión | Tamaño | Descarga Directa (GitHub) | Mirror Google Drive | Web Oficial |
-| --- | :---: | :---: | :---: | :---: | :---: |
-| **💬 XtreamByte Chat** | `v2.4.3` | 11.93 MB | [⬇️ Descargar APK](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreambyte-chat-v2.4.3/XtreamByte-Chat-v2.4.3.apk) | [☁️ Google Drive](https://drive.usercontent.google.com/download?id=1Cy9XwTMTA4A1cxeeOPmAu6tIWA8zN7ew&export=download&confirm=t) | [Ver guía](https://xtreambyte.com/aplicaciones-android/xtreambyte-chat) |
-| **🛡️ XtreamVault** | `v2.7.1` | 15.41 MB | [⬇️ Descargar APK](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-v2.7.1/XtreamVault-v2.7.1.apk) | [☁️ Google Drive](https://drive.usercontent.google.com/download?id=1UiIYw3oIXPFr81dxzvq9wZ9YTw-2vo2G&export=download&confirm=t) | [Ver guía](https://xtreambyte.com/aplicaciones-android/xtreamvault) |
+| Plataforma / App | Versión | Paquetes | Descarga Directa (GitHub) | Mirror Google Drive | Guía Web |
+| --- | :---: | --- | --- | --- | :---: |
+| **🍎 XtreamVault Mac** | `v2.7.2` | Apple Silicon (M1–M5) & Intel | [⬇️ Apple Silicon](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.7.2/XtreamVault-2.7.2-mac-arm64.zip) · [⬇️ Intel x64](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.7.2/XtreamVault-2.7.2-mac-x64.zip) | [☁️ M1–M5](https://drive.usercontent.google.com/download?id=1FnQZU26R6BFYq38pUPKIR52xs2Yw-Uku&export=download&confirm=t) · [☁️ Intel](https://drive.usercontent.google.com/download?id=1Ohpc7nGOxiyMzw4k0vvW3xLbAPzSbrlW&export=download&confirm=t) | [Ver guía](https://xtreambyte.com/programas-mac/xtreamvault) |
+| **🪟 XtreamVault Windows** | `v2.7.1` | Instalador `.exe` & Portable `.zip` | [⬇️ Instalador .exe](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.7.1/XtreamVault-2.7.1-win-x64-Setup.exe) · [⬇️ Portable .zip](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.7.1/XtreamVault-2.7.1-win-x64.zip) | [☁️ .exe](https://drive.usercontent.google.com/download?id=1bRvDk9FSwEHfY6xofwQTvXtNqEvxU3Y8&export=download&confirm=t) · [☁️ .zip](https://drive.usercontent.google.com/download?id=1a1oNJ72j-DsrfgSZEfDDrHG5gWm2iM5n&export=download&confirm=t) | [Ver guía](https://xtreambyte.com/programas-windows/xtreamvault) |
+| **🤖 XtreamVault Android** | `v2.7.1` | APK (15.41 MB) | [⬇️ Descargar APK](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-v2.7.1/XtreamVault-v2.7.1.apk) | [☁️ Google Drive](https://drive.usercontent.google.com/download?id=1UiIYw3oIXPFr81dxzvq9wZ9YTw-2vo2G&export=download&confirm=t) | [Ver guía](https://xtreambyte.com/aplicaciones-android/xtreamvault) |
+| **💬 XtreamByte Chat Android** | `v2.4.3` | APK (11.93 MB) | [⬇️ Descargar APK](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreambyte-chat-v2.4.3/XtreamByte-Chat-v2.4.3.apk) | [☁️ Google Drive](https://drive.usercontent.google.com/download?id=1Cy9XwTMTA4A1cxeeOPmAu6tIWA8zN7ew&export=download&confirm=t) | [Ver guía](https://xtreambyte.com/aplicaciones-android/xtreambyte-chat) |
 
 ---
 
-## 💬 XtreamByte Chat — Historial Completo de Builds
+## 🍎 XtreamVault para Mac (macOS) — Historial Completo
+
+> Gestor Zero-Knowledge nativo para macOS (Apple Silicon M1–M5 e Intel) con blindaje anti-phishing, Touch ID, captura de códigos QR 2FA desde pantalla, extensiones v2.8.1 para Chrome y Mozilla Firefox y sincronización E2EE.
+
+| Versión | Fecha | Apple Silicon (M1–M5) | Mac Intel (x64) | Notas |
+| :---: | :---: | --- | --- | :---: |
+| `v2.7.2` ⭐ | 2026-12-27 | [⬇️ arm64 (105.55 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.7.2/XtreamVault-2.7.2-mac-arm64.zip) | [⬇️ x64 (111.81 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.7.2/XtreamVault-2.7.2-mac-x64.zip) | [Notas y SHA-256](https://github.com/strikergcom/xtreambyte-releases/releases/tag/xtreamvault-mac-v2.7.2) |
+| `v2.7.1` | 2026-12-27 | [⬇️ arm64 (105.53 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.7.1/XtreamVault-2.7.1-mac-arm64.zip) | [⬇️ x64 (110.22 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.7.1/XtreamVault-2.7.1-mac-x64.zip) | [Notas y SHA-256](https://github.com/strikergcom/xtreambyte-releases/releases/tag/xtreamvault-mac-v2.7.1) |
+| `v2.7.0` | 2026-12-27 | [⬇️ arm64 (105.53 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.7.0/XtreamVault-2.7.0-mac-arm64.zip) | [⬇️ x64 (110.21 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.7.0/XtreamVault-2.7.0-mac-x64.zip) | [Notas y SHA-256](https://github.com/strikergcom/xtreambyte-releases/releases/tag/xtreamvault-mac-v2.7.0) |
+| `v2.6.0` | 2026-12-26 | [⬇️ arm64 (105.49 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.6.0/XtreamVault-2.6.0-mac-arm64.zip) | [⬇️ x64 (110.17 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.6.0/XtreamVault-2.6.0-mac-x64.zip) | [Notas y SHA-256](https://github.com/strikergcom/xtreambyte-releases/releases/tag/xtreamvault-mac-v2.6.0) |
+| `v2.5.0` | 2026-12-26 | [⬇️ arm64 (105.41 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.5.0/XtreamVault-2.5.0-mac-arm64.zip) | [⬇️ x64 (110.10 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.5.0/XtreamVault-2.5.0-mac-x64.zip) | [Notas y SHA-256](https://github.com/strikergcom/xtreambyte-releases/releases/tag/xtreamvault-mac-v2.5.0) |
+| `v2.4.0` | 2026-12-21 | [⬇️ arm64 (109.06 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.4.0/XtreamVault-2.4.0-mac-arm64.zip) | [⬇️ x64 (115.49 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.4.0/XtreamVault-2.4.0-mac-x64.zip) | [Notas y SHA-256](https://github.com/strikergcom/xtreambyte-releases/releases/tag/xtreamvault-mac-v2.4.0) |
+| `v2.3.0` | 2026-12-21 | [⬇️ arm64 (109.02 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.3.0/XtreamVault-2.3.0-mac-arm64.zip) | [⬇️ x64 (115.45 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-mac-v2.3.0/XtreamVault-2.3.0-mac-x64.zip) | [Notas y SHA-256](https://github.com/strikergcom/xtreambyte-releases/releases/tag/xtreamvault-mac-v2.3.0) |
+
+---
+
+## 🪟 XtreamVault para Windows PC — Historial Completo
+
+> Gestor Zero-Knowledge nativo para Windows PC con blindaje anti-phishing, captura de códigos QR 2FA desde pantalla, extensiones v2.8.1 para Chrome y Mozilla Firefox y sincronización E2EE con Mac y Android.
+
+| Versión | Fecha | Instalador (.exe) | Portable (.zip) | Notas |
+| :---: | :---: | --- | --- | :---: |
+| `v2.7.1` ⭐ | 2026-12-27 | [⬇️ Setup.exe (95.30 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.7.1/XtreamVault-2.7.1-win-x64-Setup.exe) | [⬇️ Portable.zip (127.60 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.7.1/XtreamVault-2.7.1-win-x64.zip) | [Notas y SHA-256](https://github.com/strikergcom/xtreambyte-releases/releases/tag/xtreamvault-win-v2.7.1) |
+| `v2.7.0` | 2026-12-27 | [⬇️ Setup.exe (95.28 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.7.0/XtreamVault-2.7.0-win-x64-Setup.exe) | [⬇️ Portable.zip (127.59 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.7.0/XtreamVault-2.7.0-win-x64.zip) | [Notas y SHA-256](https://github.com/strikergcom/xtreambyte-releases/releases/tag/xtreamvault-win-v2.7.0) |
+| `v2.6.0` | 2026-12-26 | [⬇️ Setup.exe (95.28 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.6.0/XtreamVault-2.6.0-win-x64-Setup.exe) | [⬇️ Portable.zip (127.55 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.6.0/XtreamVault-2.6.0-win-x64.zip) | [Notas y SHA-256](https://github.com/strikergcom/xtreambyte-releases/releases/tag/xtreamvault-win-v2.6.0) |
+| `v2.5.0` | 2026-12-26 | [⬇️ Setup.exe (95.30 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.5.0/XtreamVault-2.5.0-win-x64-Setup.exe) | [⬇️ Portable.zip (127.48 MB)](https://github.com/strikergcom/xtreambyte-releases/releases/download/xtreamvault-win-v2.5.0/XtreamVault-2.5.0-win-x64.zip) | [Notas y SHA-256](https://github.com/strikergcom/xtreambyte-releases/releases/tag/xtreamvault-win-v2.5.0) |
+
+---
+
+## 💬 XtreamByte Chat (Android) — Historial Completo
 
 > App oficial nativa con respuestas y reacciones en Historias 24h enviadas al chat privado, notas de voz con candado manos libres, divisor de «Mensajes no leídos», «escribiendo...» en vivo y estado «💭 ¿Qué estás pensando?»
 
@@ -35,7 +68,7 @@ Repositorio oficial de distribución binaria (**GitHub Releases**) para las apli
 
 ---
 
-## 🛡️ XtreamVault — Historial Completo de Builds
+## 🛡️ XtreamVault (Android) — Historial Completo
 
 > Gestor Zero-Knowledge blindado anti-phishing con escáner QR 2FA integrado (cámara, galería y otpauth://), Keystore AES-256-GCM, Passkeys NFC (YubiKey) y Notas Triple-AEAD
 
@@ -55,8 +88,5 @@ Repositorio oficial de distribución binaria (**GitHub Releases**) para las apli
 
 ---
 
-## 📲 Cómo instalar un APK en Android
-1. Descarga la última versión desde el enlace directo de arriba o desde [xtreambyte.com/aplicaciones-android](https://xtreambyte.com/aplicaciones-android).
-2. Abre el archivo `.apk` descargado desde tus notificaciones o el gestor de archivos.
-3. Si Android lo solicita, habilita **Instalar apps desconocidas** para tu navegador.
-4. Verifica el checksum **SHA-256** publicado en cada release si deseas comprobar la integridad del paquete.
+## 🔐 Verificación de Integridad
+Todos los instaladores (`.zip`, `.exe`, `.apk`) incluyen su hash **SHA-256** verificado dentro de las notas de cada Release y en [xtreambyte.com](https://xtreambyte.com).
