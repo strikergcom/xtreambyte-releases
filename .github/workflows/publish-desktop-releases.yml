@@ -1,0 +1,155 @@
+name: Publish Desktop (Mac & Windows) Releases
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-desktop:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download, verify SHA-256, and publish all 11 Desktop Releases (22 assets)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          import subprocess
+          from pathlib import Path
+
+          repo = os.environ["REPO"]
+          releases = json.loads(Path("desktop-releases-manifest.json").read_text("utf-8"))
+
+          existing = set()
+          out = subprocess.check_output(["gh", "release", "list", "-R", repo, "--limit", "100", "--json", "tagName"], text=True)
+          for r in json.loads(out or "[]"):
+              existing.add(r["tagName"])
+
+          def sha256_file(p: Path) -> str:
+              h = hashlib.sha256()
+              with p.open("rb") as f:
+                  for chunk in iter(lambda: f.read(1024 * 1024), b""):
+                      h.update(chunk)
+              return h.hexdigest()
+
+          def fmt_mb(n: int) -> str:
+              return f"{n / (1024 * 1024):.2f} MB"
+
+          tmp = Path("/tmp/desktop_assets")
+          tmp.mkdir(parents=True, exist_ok=True)
+
+          for idx, r in enumerate(releases, 1):
+              tag = r["tag"]
+              assets = r["assets"]
+              plat = r["platform"]
+
+              if tag in existing:
+                  info = json.loads(subprocess.check_output(["gh", "release", "view", tag, "-R", repo, "--json", "assets"], text=True))
+                  remote_map = {a.get("name"): int(a.get("size") or 0) for a in (info.get("assets") or [])}
+                  all_present = all(remote_map.get(a["filename"]) == int(a["size"]) for a in assets)
+                  if all_present:
+                      print(f"[{idx}/{len(releases)}] Already complete: {tag}", flush=True)
+                      continue
+
+              local_files = []
+              for a in assets:
+                  fn = a["filename"]
+                  exp_sha = a["sha256"]
+                  exp_size = int(a["size"])
+                  dest = tmp / fn
+                  print(f"[{idx}/{len(releases)}] Downloading {fn} ({fmt_mb(exp_size)}) from Google Drive...", flush=True)
+                  subprocess.check_call(["curl", "-fSL", "--retry", "4", "--retry-delay", "4", a["driveDownloadUrl"], "-o", str(dest)])
+                  got_size = dest.stat().st_size
+                  got_sha = sha256_file(dest)
+                  if got_size != exp_size or got_sha != exp_sha:
+                      raise RuntimeError(
+                          f"Checksum/size mismatch for {fn}: got {got_sha} ({got_size} bytes), expected {exp_sha} ({exp_size} bytes)"
+                      )
+                  print(f"   ✓ Verified SHA-256 for {fn}", flush=True)
+                  local_files.append(str(dest))
+
+              badge = "⭐ **Última versión oficial**" if r["isLatest"] else "📦 Versión histórica (archivo)"
+              plat_icon = "🍎" if plat == "mac" else "🪟"
+
+              files_table = [
+                  "| Variante / Arquitectura | Archivo | Tamaño | Descarga (GitHub) | Mirror (Drive) |",
+                  "| --- | --- | :---: | :---: | :---: |",
+              ]
+              sha_lines = []
+              for a in assets:
+                  files_table.append(
+                      f"| **{a['arch']}** | `{a['filename']}` | {fmt_mb(int(a['size']))} | [⬇️ GitHub]({a['githubDownloadUrl']}) | [☁️ Drive]({a['driveDownloadUrl']}) |"
+                  )
+                  sha_lines.append(f"{a['sha256']}  {a['filename']}")
+
+              extra_install = ""
+              if plat == "mac":
+                  extra_install = (
+                      "\n### 💻 Instalación rápida en macOS (Terminal)\n"
+                      "```bash\n"
+                      'curl -fL "https://xtreambyte.com/api/apps/xtreamvault/mac?arch=arm64" -o /tmp/XtreamVault.zip && rm -rf /Applications/XtreamVault.app && ditto -xk /tmp/XtreamVault.zip /Applications && rm -f /tmp/XtreamVault.zip && open -a XtreamVault\n'
+                      "```\n"
+                      "*(Para Mac Intel cambia `arch=arm64` por `arch=x64`.)*\n"
+                  )
+              else:
+                  extra_install = (
+                      "\n### 💻 Instalación en Windows PC\n"
+                      "- **Instalador recomendado (`.exe`):** ejecuta `Setup.exe` (si Windows SmartScreen avisa, pulsa **Más información → Ejecutar de todas formas**).\n"
+                      "- **Versión Portable (`.zip`):** descomprime en cualquier carpeta y ejecuta `XtreamVault.exe` sin instalar.\n"
+                  )
+
+              notes = (
+                  f"## {plat_icon} {r['appName']} `v{r['version']}`\n\n"
+                  f"{badge}\n\n"
+                  f"### 📋 Información de la compilación\n"
+                  f"| Campo | Valor |\n"
+                  f"| --- | --- |\n"
+                  f"| **Programa** | {r['appName']} |\n"
+                  f"| **Versión** | `v{r['version']}` |\n"
+                  f"| **Sistema mínimo** | {r['minOs']} |\n"
+                  f"| **Fecha de publicación** | {r['date']} |\n\n"
+                  f"### 📦 Archivos incluidos\n"
+                  + "\n".join(files_table)
+                  + "\n\n"
+                  f"### 📝 Descripción\n"
+                  f"{r['tagline']}\n\n"
+                  f"### ✨ Novedades y cambios en `v{r['version']}`\n"
+                  f"{r['changelog']}\n"
+                  + extra_install
+                  + "\n### 🔐 Verificación de integridad (SHA-256)\n"
+                  "```text\n"
+                  + "\n".join(sha_lines)
+                  + "\n```\n\n"
+                  f"### 🔗 Enlaces oficiales\n"
+                  f"- 🌐 **Página oficial y guía completa:** {r['webUrl']}\n"
+                  f"- 📂 **Carpeta mirror en Google Drive:** {r['driveFolderUrl']}\n"
+              )
+
+              notes_path = tmp / f"{tag}.md"
+              notes_path.write_text(notes, "utf-8")
+              title = f"{r['appName']} v{r['version']}" + (" (Actual)" if r["isLatest"] else "")
+
+              if tag in existing:
+                  subprocess.check_call(["gh", "release", "upload", tag, *local_files, "-R", repo, "--clobber"])
+                  subprocess.check_call(["gh", "release", "edit", tag, "-R", repo, "--title", title, "--notes-file", str(notes_path)])
+              else:
+                  cmd = ["gh", "release", "create", tag, *local_files, "-R", repo, "--title", title, "--notes-file", str(notes_path)]
+                  if not r["isLatest"]:
+                      cmd.append("--latest=false")
+                  subprocess.check_call(cmd)
+
+              for lf in local_files:
+                  Path(lf).unlink(missing_ok=True)
+              notes_path.unlink(missing_ok=True)
+              print(f"   ✓ Published {tag} ({len(assets)} assets)", flush=True)
+
+          print("ALL_11_DESKTOP_RELEASES_DONE", flush=True)
+          PY
