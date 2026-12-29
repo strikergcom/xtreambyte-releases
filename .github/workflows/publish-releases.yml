@@ -1,0 +1,122 @@
+name: Publish Android APK Releases
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download, verify SHA-256, and publish all 21 Android APK Releases
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          import subprocess
+          import urllib.request
+          from pathlib import Path
+
+          repo = os.environ["REPO"]
+          releases = json.loads(Path("releases-manifest.json").read_text("utf-8"))
+
+          existing = set()
+          out = subprocess.check_output(["gh", "release", "list", "-R", repo, "--limit", "100", "--json", "tagName"], text=True)
+          for r in json.loads(out or "[]"):
+              existing.add(r["tagName"])
+
+          def sha256_file(p: Path) -> str:
+              h = hashlib.sha256()
+              with p.open("rb") as f:
+                  for chunk in iter(lambda: f.read(1024 * 1024), b""):
+                      h.update(chunk)
+              return h.hexdigest()
+
+          def fmt_mb(n: int) -> str:
+              return f"{n / (1024 * 1024):.2f} MB"
+
+          tmp = Path("/tmp/apks")
+          tmp.mkdir(parents=True, exist_ok=True)
+
+          for idx, r in enumerate(releases, 1):
+              tag = r["tag"]
+              fn = r["filename"]
+              expected_sha = r["sha256"]
+              expected_size = int(r["size"])
+              apk_path = tmp / fn
+              asset_url = f"https://github.com/{repo}/releases/download/{tag}/{fn}"
+
+              if tag in existing:
+                  info = json.loads(subprocess.check_output(["gh", "release", "view", tag, "-R", repo, "--json", "assets"], text=True))
+                  has_asset = any(a.get("name") == fn and int(a.get("size") or 0) == expected_size for a in (info.get("assets") or []))
+                  if has_asset:
+                      print(f"[{idx}/{len(releases)}] Already complete: {tag}", flush=True)
+                      continue
+
+              print(f"[{idx}/{len(releases)}] Downloading {fn} from Drive mirror...", flush=True)
+              subprocess.check_call(["curl", "-fSL", "--retry", "4", "--retry-delay", "3", r["driveDownloadUrl"], "-o", str(apk_path)])
+              got_sha = sha256_file(apk_path)
+              got_size = apk_path.stat().st_size
+              if got_sha != expected_sha or got_size != expected_size:
+                  raise RuntimeError(f"Checksum mismatch for {fn}: got {got_sha} ({got_size}), expected {expected_sha} ({expected_size})")
+
+              badge = "⭐ **Última versión oficial**" if r["isLatest"] else "📦 Versión histórica (archivo)"
+              notes = f"""## {r['appName']} `v{r['version']}`
+
+          {badge}
+
+          ### 📋 Información del paquete
+          | Campo | Valor |
+          | --- | --- |
+          | **Aplicación** | {r['appName']} |
+          | **Versión** | `v{r['version']}` |
+          | **Archivo APK** | `{fn}` |
+          | **Package ID** | `{r['packageName']}` |
+          | **Android mínimo** | {r['minAndroid']} |
+          | **Fecha de publicación** | {r['date']} |
+          | **Tamaño** | {fmt_mb(expected_size)} (`{expected_size:,}` bytes) |
+
+          ### 📝 Descripción
+          {r['tagline']}
+
+          ### ✨ Novedades y cambios en `v{r['version']}`
+          {r['changelog']}
+
+          ### 🔐 Verificación de integridad (SHA-256)
+          ```text
+          {expected_sha}
+          ```
+
+          ### 🔗 Enlaces oficiales
+          - 🌐 **Página oficial:** https://xtreambyte.com/aplicaciones-android/{r['slug']}
+          - ⬇️ **Descarga directa (GitHub Releases):** {asset_url}
+          - ☁️ **Mirror alternativo (Google Drive):** {r['driveDownloadUrl']}
+          """
+              notes_path = tmp / f"{tag}.md"
+              notes_path.write_text(notes, "utf-8")
+              title = f"{r['appName']} v{r['version']}" + (" (Actual)" if r["isLatest"] else "")
+
+              if tag in existing:
+                  subprocess.check_call(["gh", "release", "upload", tag, str(apk_path), "-R", repo, "--clobber"])
+                  subprocess.check_call(["gh", "release", "edit", tag, "-R", repo, "--title", title, "--notes-file", str(notes_path)])
+              else:
+                  cmd = ["gh", "release", "create", tag, str(apk_path), "-R", repo, "--title", title, "--notes-file", str(notes_path)]
+                  if not r["isLatest"]:
+                      cmd.append("--latest=false")
+                  subprocess.check_call(cmd)
+
+              apk_path.unlink(missing_ok=True)
+              notes_path.unlink(missing_ok=True)
+              print(f"   ✓ Published {tag}", flush=True)
+
+          print("ALL_21_RELEASES_DONE", flush=True)
+          PY
